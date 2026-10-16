@@ -1,0 +1,249 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #edf0ec;
+  --surface: #ffffff;
+  --surface2: #e3e8e3;
+  --line: #d2d9d2;
+  --fg: #12201b;
+  --muted: #53635c;
+  --accent: #0f6b57;
+  --accent-fg: #ffffff;
+  --board: #12392f;
+  --board2: #0b2a22;
+  --chalk: #f4f2e8;
+  --chalk-dim: #b7c8be;
+  --yellow: #f3cf5b;
+  --present: #14876a;
+  --present-soft: #d9f1e9;
+  --past: #a86a0c;
+  --past-soft: #f9ecd1;
+  --future: #b13a63;
+  --future-soft: #f8e1ea;
+  --r-sub: #1d5cd0;
+  --r-sub-bg: #e1ebff;
+  --r-aux: #a95f00;
+  --r-aux-bg: #fdebcc;
+  --r-not: #c12a2a;
+  --r-not-bg: #fce2e2;
+  --r-verb: #0b7547;
+  --r-verb-bg: #d7f3e5;
+  --r-obj: #7436c0;
+  --r-obj-bg: #ede2fa;
+  --r-adv: #46545e;
+  --r-adv-bg: #e6eaed;
+  --r-by: #7a6200;
+  --r-by-bg: #f4edc8;
+  --r-rep: #6a7872;
+  --warn-bg: #fdecd9;
+  --warn-fg: #7a3b00;
+  --err-bg: #fde4e4;
+  --err-fg: #8a1c1c;
+  --shadow: 0 1px 2px rgba(10, 30, 22, 0.06), 0 8px 24px rgba(10, 30, 22, 0.06);
+
+  --f-display: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
+  --f-body: 'Figtree', 'Segoe UI', system-ui, sans-serif;
+  --f-mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+  --f-ur: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', 'Noto Naskh Arabic', serif;
+  --f-hi: 'Noto Sans Devanagari', 'Mangal', sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not(.light) {
+    --bg: #0a1310;
+    --surface: #111d18;
+    --surface2: #192721;
+    --line: #26382f;
+    --fg: #e8f1ec;
+    --muted: #9bb0a5;
+    --accent: #4fd1a5;
+    --accent-fg: #06130e;
+    --board: #0f2f27;
+    --board2: #09211b;
+    --present: #4fd1a5;
+    --present-soft: #123228;
+    --past: #f0b45a;
+    --past-soft: #33260f;
+    --future: #f08aab;
+    --future-soft: #3a1a27;
+    --r-sub: #8fb8ff;
+    --r-sub-bg: #1b2c4d;
+    --r-aux: #ffc266;
+    --r-aux-bg: #3b2a0c;
+    --r-not: #ff8f8f;
+    --r-not-bg: #3f1a1a;
+    --r-verb: #6fe0ab;
+    --r-verb-bg: #12372a;
+    --r-obj: #c9a8ff;
+    --r-obj-bg: #2b1d47;
+    --r-adv: #b3c0c9;
+    --r-adv-bg: #222d35;
+    --r-by: #e8cf6a;
+    --r-by-bg: #352e0e;
+    --r-rep: #8fa59a;
+    --warn-bg: #33260f;
+    --warn-fg: #f3c98a;
+    --err-bg: #3d1a1a;
+    --err-fg: #f5b4b4;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 10px 28px rgba(0, 0, 0, 0.35);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"],
+html.dark {
+  --bg: #0a1310;
+  --surface: #111d18;
+  --surface2: #192721;
+  --line: #26382f;
+  --fg: #e8f1ec;
+  --muted: #9bb0a5;
+  --accent: #4fd1a5;
+  --accent-fg: #06130e;
+  --board: #0f2f27;
+  --board2: #09211b;
+  --present: #4fd1a5;
+  --present-soft: #123228;
+  --past: #f0b45a;
+  --past-soft: #33260f;
+  --future: #f08aab;
+  --future-soft: #3a1a27;
+  --r-sub: #8fb8ff;
+  --r-sub-bg: #1b2c4d;
+  --r-aux: #ffc266;
+  --r-aux-bg: #3b2a0c;
+  --r-not: #ff8f8f;
+  --r-not-bg: #3f1a1a;
+  --r-verb: #6fe0ab;
+  --r-verb-bg: #12372a;
+  --r-obj: #c9a8ff;
+  --r-obj-bg: #2b1d47;
+  --r-adv: #b3c0c9;
+  --r-adv-bg: #222d35;
+  --r-by: #e8cf6a;
+  --r-by-bg: #352e0e;
+  --r-rep: #8fa59a;
+  --warn-bg: #33260f;
+  --warn-fg: #f3c98a;
+  --err-bg: #3d1a1a;
+  --err-fg: #f5b4b4;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 10px 28px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--f-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Typography Helpers */
+.font-display {
+  font-family: var(--f-display);
+}
+
+.font-mono {
+  font-family: var(--f-mono);
+}
+
+.font-urdu,
+.ur {
+  font-family: var(--f-ur);
+  line-height: 2.2;
+}
+
+.font-hindi,
+.hi {
+  font-family: var(--f-hi);
+  line-height: 1.7;
+}
+
+/* Grammar Token Roles */
+.w {
+  padding: 1px 6px;
+  border-radius: 6px;
+  display: inline-block;
+  line-height: 1.4;
+  transition: all 0.15s ease;
+}
+
+.r-sub {
+  color: var(--r-sub);
+  background-color: var(--r-sub-bg);
+}
+
+.r-aux {
+  color: var(--r-aux);
+  background-color: var(--r-aux-bg);
+}
+
+.r-not {
+  color: var(--r-not);
+  background-color: var(--r-not-bg);
+}
+
+.r-verb {
+  color: var(--r-verb);
+  background-color: var(--r-verb-bg);
+}
+
+.r-obj {
+  color: var(--r-obj);
+  background-color: var(--r-obj-bg);
+}
+
+.r-adv {
+  color: var(--r-adv);
+  background-color: var(--r-adv-bg);
+}
+
+.r-by {
+  color: var(--r-by);
+  background-color: var(--r-by-bg);
+}
+
+.r-rep {
+  color: var(--r-rep);
+  background-color: transparent;
+  padding: 0 2px;
+}
+
+.r-p {
+  padding: 0;
+}
+
+/* Disable word coloring mode */
+.nocolor .w {
+  background-color: transparent !important;
+  color: inherit !important;
+  padding: 0 1px !important;
+}
+
+/* Chalkboard Hero texture styling */
+.chalkboard-bg {
+  border-radius: 20px;
+  border: 5px solid #8a6a3f;
+  background: radial-gradient(900px 300px at 15% -10%, rgba(255, 255, 255, 0.08), transparent 60%),
+              radial-gradient(700px 260px at 90% 110%, rgba(255, 255, 255, 0.06), transparent 60%),
+              linear-gradient(160deg, var(--board), var(--board2));
+  box-shadow: var(--shadow), inset 0 0 50px rgba(0, 0, 0, 0.4);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}

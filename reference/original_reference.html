@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tenses Master</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap">
+<style>
+/* Layout: chalkboard hero (sentence + subject chips + verb forms) -> sticky control bar -> formula-first tense cards (By Tense) or subject cards (By Subject). */
+:root{
+  --bg:#edf0ec; --surface:#ffffff; --surface2:#e3e8e3; --line:#d2d9d2; --fg:#12201b; --muted:#53635c;
+  --accent:#0f6b57; --accent-fg:#ffffff;
+  --board:#12392f; --board2:#0b2a22; --chalk:#f4f2e8; --chalk-dim:#b7c8be; --yellow:#f3cf5b;
+  --present:#14876a; --present-soft:#d9f1e9; --past:#a86a0c; --past-soft:#f9ecd1; --future:#b13a63; --future-soft:#f8e1ea;
+  --r-sub:#1d5cd0; --r-sub-bg:#e1ebff; --r-aux:#a95f00; --r-aux-bg:#fdebcc; --r-not:#c12a2a; --r-not-bg:#fce2e2;
+  --r-verb:#0b7547; --r-verb-bg:#d7f3e5; --r-obj:#7436c0; --r-obj-bg:#ede2fa; --r-adv:#46545e; --r-adv-bg:#e6eaed;
+  --r-by:#7a6200; --r-by-bg:#f4edc8; --r-rep:#6a7872;
+  --warn-bg:#fdecd9; --warn-fg:#7a3b00; --err-bg:#fde4e4; --err-fg:#8a1c1c; --shadow:0 1px 2px rgba(10,30,22,.06),0 8px 24px rgba(10,30,22,.06);
+  --f-display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --f-body:'Figtree','Segoe UI',system-ui,sans-serif;
+  --f-mono:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+  --f-ur:'Noto Nastaliq Urdu','Jameel Noori Nastaleeq','Noto Naskh Arabic',serif;
+  --f-hi:'Noto Sans Devanagari','Mangal',sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0a1310; --surface:#111d18; --surface2:#192721; --line:#26382f; --fg:#e8f1ec; --muted:#9bb0a5;
+    --accent:#4fd1a5; --accent-fg:#06130e; --board:#0f2f27; --board2:#09211b;
+    --present:#4fd1a5; --present-soft:#123228; --past:#f0b45a; --past-soft:#33260f; --future:#f08aab; --future-soft:#3a1a27;
+    --r-sub:#8fb8ff; --r-sub-bg:#1b2c4d; --r-aux:#ffc266; --r-aux-bg:#3b2a0c; --r-not:#ff8f8f; --r-not-bg:#3f1a1a;
+    --r-verb:#6fe0ab; --r-verb-bg:#12372a; --r-obj:#c9a8ff; --r-obj-bg:#2b1d47; --r-adv:#b3c0c9; --r-adv-bg:#222d35;
+    --r-by:#e8cf6a; --r-by-bg:#352e0e; --r-rep:#8fa59a;
+    --warn-bg:#33260f; --warn-fg:#f3c98a; --err-bg:#3d1a1a; --err-fg:#f5b4b4; --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0a1310; --surface:#111d18; --surface2:#192721; --line:#26382f; --fg:#e8f1ec; --muted:#9bb0a5;
+  --accent:#4fd1a5; --accent-fg:#06130e; --board:#0f2f27; --board2:#09211b;
+  --present:#4fd1a5; --present-soft:#123228; --past:#f0b45a; --past-soft:#33260f; --future:#f08aab; --future-soft:#3a1a27;
+  --r-sub:#8fb8ff; --r-sub-bg:#1b2c4d; --r-aux:#ffc266; --r-aux-bg:#3b2a0c; --r-not:#ff8f8f; --r-not-bg:#3f1a1a;
+  --r-verb:#6fe0ab; --r-verb-bg:#12372a; --r-obj:#c9a8ff; --r-obj-bg:#2b1d47; --r-adv:#b3c0c9; --r-adv-bg:#222d35;
+  --r-by:#e8cf6a; --r-by-bg:#352e0e; --r-rep:#8fa59a;
+  --warn-bg:#33260f; --warn-fg:#f3c98a; --err-bg:#3d1a1a; --err-fg:#f5b4b4; --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px rgba(0,0,0,.35);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.5;
+  padding-block:16px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ur{font-family:var(--f-ur);line-height:2.15}
+.hi{font-family:var(--f-hi);line-height:1.7}
+</style>
+</head>
+<body>
+<!-- Original file preserved for reference -->
+</body>
+</html>
